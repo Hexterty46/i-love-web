@@ -7,18 +7,20 @@ div {
   width: random(5rem, 20rem);
   height: random(5rem, 15rem);
   background-color: #ff0000;
-  position: absolute;
+  /* position: absolute; */
+
 
   &:hover {
-    top: random(0%, 90%);
-    left: random(0%, 90%);
+    /* top: random(0%, 90%); */
+    /* left: random(0%, 90%); */
+    translate: random(0%, 90%) random(0%, 50%);
     background-color: green;
     cursor: pointer;
   }
 }
 
-div:hover {
+/* div:hover {
   top: random(0%, 90%);
   left: random(0%, 90%);
   background-color: green;
-}
+} */
